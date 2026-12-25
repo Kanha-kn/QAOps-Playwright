@@ -20,7 +20,7 @@ const config = ({
 
   use: {
     browserName: "chromium",
-    headless: false,
+    headless: true,
     actionTimeout: 10 * 1000,   // This is the timeout for each action
     navigationTimeout: 30 * 1000,  // for navigating
     screenshot: "retain-on-failure", // captures screenshot of each execution step // same with this also like trace
